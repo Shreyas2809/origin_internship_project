@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ORIGIN. | Contemporary Streetwear & Luxury Essentials</title>
+  <meta name="description"
+    content="ORIGIN. Contemporary streetwear stripped back to what matters — bold silhouettes, considered details, and everyday pieces made to become your own.">
+  <link rel="stylesheet" href="style.css">
+  <!-- Remix Icons for crisp UI icons -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- ==========================================================================
+       Header Navigation
+       ========================================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="header-container">
+      <!-- Brand Logo in Aclonica Font -->
+      <a href="#" class="brand-logo" id="header-logo">
+        ORIGIN<span class="dot">.</span>
+      </a>
+
+      <!-- Navigation Links -->
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop All</a></li>
+          <li><a href="collections.html">Collections</a></li>
+          <li><a href="index.html#story">Our Story</a></li>
+        </ul>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="header-actions">
+        <button class="cart-icon-btn" id="open-cart-btn" aria-label="Shopping Cart">
+          <i class="ri-shopping-bag-3-line"></i>
+          <span class="cart-count-badge" id="cart-badge-count">0</span>
+        </button>
+        <a href="shop.html" class="btn-pill-header">Shop now</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==========================================================================
+         Hero Section with Layered Watermark & Auto/Manual Carousel
+         ========================================================================== -->
+    <section class="hero-section" id="hero">
+      <!-- Background Image Slides -->
+      <div class="hero-bg-container">
+        <div class="hero-bg-slide active" style="background-image: url('design_assets/Bg hero section 1.png');"></div>
+        <div class="hero-bg-slide" style="background-image: url('design_assets/bg hero 2.png');"></div>
+      </div>
+
+      <!-- Watermark text behind model cutout -->
+      <div class="hero-watermark">ORIGIN.</div>
+
+      <!-- Cutout Model Layer -->
+      <div class="hero-model-container">
+        <img src="design_assets/model hero section 1.png" alt="ORIGIN Hero Model Red Jacket"
+          class="hero-model-slide active" id="hero-model-1">
+        <img src="design_assets/model hero 2.png" alt="ORIGIN Hero Model Black Hoodie" class="hero-model-slide"
+          id="hero-model-2">
+      </div>
+
+      <!-- Foreground Content -->
+      <div class="hero-content-wrapper">
+        <div class="hero-left-text">
+          <h1>BUILT FROM THE BEGINNING.</h1>
+          <p>ORIGIN. is contemporary unisex streetwear stripped back to what matters—bold silhouettes, considered
+            details, and everyday pieces made to become your own.</p>
+          <a href="shop.html" class="hero-cta-btn" id="hero-cta-button">Shop now</a>
+        </div>
+
+        <!-- Right Collection Preview Card -->
+        <div class="hero-right-card">
+          <img src="design_assets/collection 2 theme.png" alt="Collection Preview" class="hero-card-img"
+            id="hero-card-image">
+          <div class="hero-dots-container">
+            <span class="hero-dot active" data-slide="0" onclick="setHeroSlide(0)"></span>
+            <span class="hero-dot" data-slide="1" onclick="setHeroSlide(1)"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Products Section ("New In") with Horizontal Scroll Bar & View All
+         ========================================================================== -->
+    <section class="products-section" id="products">
+      <div class="container">
+        <div class="section-header-row">
+          <div class="section-title-group">
+            <h2 class="section-title">New In</h2>
+          </div>
+
+          <div class="section-actions-group">
+            <a href="shop.html" class="btn-view-all-link">
+              View All Outfits <i class="ri-arrow-right-line"></i>
+            </a>
+
+            <div class="scroll-nav-controls">
+              <button class="scroll-nav-btn" id="scroll-prev-btn" aria-label="Previous Outfits">
+                <i class="ri-arrow-left-s-line"></i>
+              </button>
+              <button class="scroll-nav-btn" id="scroll-next-btn" aria-label="Next Outfits">
+                <i class="ri-arrow-right-s-line"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Products Horizontal Scroll Row dynamically populated by app.js (6 featured items) -->
+        <div class="products-grid products-scroll-row" id="products-grid"></div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Featured Stadium Campaign Banner
+         ========================================================================== -->
+    <section class="campaign-banner-section">
+      <img src="design_assets/ChatGPT Image Aug 8, 2026, 04_30_45 PM.png" alt="ORIGIN Stadium Campaign"
+        class="campaign-banner-img">
+      <div class="campaign-banner-overlay">
+        <a href="shop.html" class="btn-banner-shop">Shop now</a>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Our Story Section
+         ========================================================================== -->
+    <section class="story-section" id="story">
+      <div class="container">
+        <div class="story-grid">
+          <div class="story-image-wrapper">
+            <img src="design_assets/Screenshot 2026-08-06 194214.png" alt="ORIGIN Story Editorial">
+          </div>
+
+          <div class="story-content">
+            <h2 class="story-brand-header">ORIGIN</h2>
+            <h3 class="story-subtitle">Our Story</h3>
+            <p class="story-text">
+              ORIGIN. started with a simple idea — create pieces that feel personal, effortless, and built to last.
+            </p>
+            <p class="story-text">
+              Rooted in individuality and shaped by modern culture, we design clothing that goes beyond trends. Every
+              silhouette, detail, and collection is created with intention, giving you the freedom to make each piece
+              your own.
+            </p>
+            <p class="story-text">
+              From everyday essentials to experimental seasonal drops, ORIGIN. is about where you start, where you're
+              going, and everything you become along the way.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Value Propositions / Feature Bar
+         ========================================================================== -->
+    <section class="features-section">
+      <div class="container">
+        <div class="features-grid">
+          <div class="feature-item">
+            <div class="feature-icon-wrapper">
+              <img src="design_assets/fast-delivery_5508528.png" alt="Shipping Icon">
+            </div>
+            <h4 class="feature-title">SHIPPING WITHIN 48 HOURS</h4>
+          </div>
+
+          <div class="feature-item">
+            <div class="feature-icon-wrapper">
+              <img src="design_assets/fast-delivery_5508531.png" alt="Discount Icon">
+            </div>
+            <h4 class="feature-title">5% OFF FIRST ORDER</h4>
+          </div>
+
+          <div class="feature-item">
+            <div class="feature-icon-wrapper">
+              <img src="design_assets/cloth_6694341.png" alt="Luxury Clothing Icon">
+            </div>
+            <h4 class="feature-title">LUXURY FASHION MADE ACCESSIBLE</h4>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================================================
+       Footer Section
+       ========================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="brand-logo">ORIGIN<span class="dot">.</span></a>
+          <p>Engineered for everyday. Contemporary silhouettes and premium craftsmanship built to endure.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="shop.html">Shop All Outfits</a></li>
+            <li><a href="shop.html?category=upperwear">Upperwear Collection</a></li>
+            <li><a href="shop.html?category=bottomwear">Bottomwear Collection</a></li>
+            <li><a href="shop.html?category=after-hours">After Hours Drop</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#story">Our Story</a></li>
+            <li><a href="#">Lookbook</a></li>
+            <li><a href="#">Stores</a></li>
+            <li><a href="#">Sustainability</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Newsletter</h4>
+          <form class="newsletter-form"
+            onsubmit="event.preventDefault(); showToast('Subscribed to ORIGIN Newsletter!');">
+            <p>Join the inner circle for early access drops.</p>
+            <div class="input-group">
+              <input type="email" placeholder="Enter your email" required>
+              <button type="submit">Join</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 ORIGIN. All rights reserved.</p>
+        <p>Terms & Conditions &bull; Privacy Policy</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       Shopping Cart Drawer Component
+       ========================================================================== -->
+  <div class="cart-drawer-overlay" id="cart-overlay">
+    <div class="cart-drawer">
+      <div class="cart-header">
+        <h3>Your Cart (<span id="cart-drawer-count">0</span>)</h3>
+        <button class="close-btn" id="close-cart-btn"><i class="ri-close-line"></i></button>
+      </div>
+
+      <div class="cart-body" id="cart-items-container">
+        <!-- Rendered dynamically -->
+      </div>
+
+      <div class="cart-footer">
+        <div class="cart-subtotal">
+          <span>Subtotal</span>
+          <span id="cart-subtotal-price">$0.00</span>
+        </div>
+        <button class="btn-checkout" onclick="handleCheckout()">Proceed to Checkout</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       Product Quick View Modal Component
+       ========================================================================== -->
+  <div class="modal-overlay" id="quickview-modal">
+    <div class="modal-card">
+      <button class="modal-close-btn" id="close-modal-btn"><i class="ri-close-line"></i></button>
+
+      <div class="modal-img-wrapper">
+        <img src="" alt="Product Image" id="modal-product-img">
+      </div>
+
+      <div class="modal-info">
+        <h3 class="product-title" id="modal-product-title" style="font-size: 1.5rem; margin-bottom: 0.5rem;">PRODUCT
+          NAME</h3>
+        <p class="product-price" id="modal-product-price"
+          style="font-size: 1.25rem; font-weight: 600; color: var(--color-accent-red); margin-bottom: 1rem;">$0.00</p>
+        <p style="color: #666; font-size: 0.95rem; margin-bottom: 1.5rem;" id="modal-product-desc">Contemporary
+          oversized silhouette constructed from heavy 380GSM organic cotton fleece.</p>
+
+        <label style="font-weight: 600; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.05em;">Select
+          Size</label>
+        <div class="size-selector">
+          <div class="size-option active">S</div>
+          <div class="size-option">M</div>
+          <div class="size-option">L</div>
+          <div class="size-option">XL</div>
+        </div>
+
+        <button class="btn-checkout" id="modal-add-to-cart-btn" style="margin-top: 1.5rem;">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- Main JavaScript File -->
+  <script src="app.js"></script>
+</body>
+
+</html>

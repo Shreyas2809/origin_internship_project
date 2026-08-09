@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ORIGIN. | Shop Streetwear & Luxury Outfits</title>
+  <meta name="description" content="Explore ORIGIN's full collection of contemporary streetwear. Shop upperwear tees, hoodies, jackets, and bottomwear cargo pants, pleated trousers, and denim.">
+  <link rel="stylesheet" href="style.css">
+  <!-- Remix Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       Header Navigation
+       ========================================================================== -->
+  <header class="site-header scrolled" id="site-header">
+    <div class="header-container">
+      <!-- Brand Logo -->
+      <a href="index.html" class="brand-logo" id="header-logo">
+        ORIGIN<span class="dot">.</span>
+      </a>
+
+      <!-- Navigation Links -->
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop All</a></li>
+          <li><a href="collections.html">Collections</a></li>
+          <li><a href="index.html#story">Our Story</a></li>
+        </ul>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="header-actions">
+        <button class="cart-icon-btn" id="open-cart-btn" aria-label="Shopping Cart">
+          <i class="ri-shopping-bag-3-line"></i>
+          <span class="cart-count-badge" id="cart-badge-count">0</span>
+        </button>
+        <a href="shop.html" class="btn-pill-header">Shop now</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==========================================================================
+         Shop Hero Section
+         ========================================================================== -->
+    <section class="shop-hero-section">
+      <div class="shop-hero-bg-watermark">ORIGIN.</div>
+      <div class="container">
+        <div class="shop-hero-content">
+          <nav class="shop-breadcrumb">
+            <a href="index.html">Home</a>
+            <i class="ri-arrow-right-s-line"></i>
+            <a href="shop.html">Shop Catalog</a>
+            <i class="ri-arrow-right-s-line"></i>
+            <span class="current">All Collections</span>
+          </nav>
+
+          <h1 class="shop-title">CATALOG & OUTFITS</h1>
+          <p class="shop-subtitle">
+            Contemporary silhouettes engineered from heavyweight organic fabrics. Explore our complete drop divided into dedicated Upperwear and Bottomwear categories.
+          </p>
+
+          <div class="shop-stats-row">
+            <div class="shop-stat-badge">
+              <i class="ri-t-shirt-2-line"></i>
+              <span>Upperwear: <strong id="upperwear-count">13</strong> Items</span>
+            </div>
+            <div class="shop-stat-badge">
+              <i class="ri-pant-line"></i>
+              <span>Bottomwear: <strong id="bottomwear-count">14</strong> Items</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Shop Toolbar: Category Tabs, Search & Sort
+         ========================================================================== -->
+    <section class="shop-toolbar-section">
+      <div class="container">
+        <div class="shop-toolbar-container">
+          <!-- Category Filter Tabs -->
+          <ul class="shop-category-tabs">
+            <li>
+              <button class="shop-tab-btn filter-btn active" data-filter="all">
+                <i class="ri-apps-2-line"></i> All Outfits
+              </button>
+            </li>
+            <li>
+              <button class="shop-tab-btn filter-btn" data-filter="c126">
+                <i class="ri-rocket-line"></i> Origin C126
+              </button>
+            </li>
+            <li>
+              <button class="shop-tab-btn filter-btn" data-filter="after-hours">
+                <i class="ri-moon-line"></i> After Hours Racing
+              </button>
+            </li>
+            <li>
+              <button class="shop-tab-btn filter-btn" data-filter="upperwear">
+                <i class="ri-t-shirt-line"></i> Upperwear
+              </button>
+            </li>
+            <li>
+              <button class="shop-tab-btn filter-btn" data-filter="bottomwear">
+                <i class="ri-pant-line"></i> Bottomwear
+              </button>
+            </li>
+          </ul>
+
+          <!-- Search & Sort Controls -->
+          <div class="shop-search-sort-group">
+            <div class="search-box">
+              <i class="ri-search-line"></i>
+              <input type="text" id="shop-search-input" placeholder="Search outfits, fabrics, styles...">
+            </div>
+
+            <select id="shop-sort-select" class="sort-dropdown">
+              <option value="featured">Featured Outfits</option>
+              <option value="price-low">Price: Low to High</option>
+              <option value="price-high">Price: High to Low</option>
+              <option value="name">Name A-Z</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Catalog Products Sections (Upperwear & Bottomwear)
+         ========================================================================== -->
+    <div class="container" id="catalog">
+      <!-- Upperwear Section -->
+      <section class="category-section-block" id="upperwear-section">
+        <div class="category-section-header">
+          <div class="category-header-title-group">
+            <h2>
+              <i class="ri-t-shirt-2-fill" style="color: var(--color-accent-red);"></i>
+              Upperwear Collection
+              <span class="category-count-badge">13 Outfits</span>
+            </h2>
+            <p>Heavyweight boxy tees, double-layered hoodies, zip fleece sweatshirts, and outerwear jackets.</p>
+          </div>
+        </div>
+
+        <div class="products-grid" id="upperwear-grid">
+          <!-- Dynamically populated by app.js -->
+        </div>
+      </section>
+
+      <!-- Bottomwear Section -->
+      <section class="category-section-block" id="bottomwear-section">
+        <div class="category-section-header">
+          <div class="category-header-title-group">
+            <h2>
+              <i class="ri-pant-fill" style="color: var(--color-accent-red);"></i>
+              Bottomwear Collection
+              <span class="category-count-badge">14 Outfits</span>
+            </h2>
+            <p>Fluid wide-leg sweatpants, tactical cargo pants, pleated formal trousers, washed denim, and shorts.</p>
+          </div>
+        </div>
+
+        <div class="products-grid" id="bottomwear-grid">
+          <!-- Dynamically populated by app.js -->
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- ==========================================================================
+       Footer Section
+       ========================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">ORIGIN<span class="dot">.</span></a>
+          <p>Engineered for everyday. Contemporary silhouettes and premium craftsmanship built to endure.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="shop.html">Shop All Outfits</a></li>
+            <li><a href="shop.html?category=upperwear">Upperwear Collection</a></li>
+            <li><a href="shop.html?category=bottomwear">Bottomwear Collection</a></li>
+            <li><a href="shop.html?category=after-hours">After Hours Drop</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="index.html#story">Our Story</a></li>
+            <li><a href="#">Lookbook</a></li>
+            <li><a href="#">Stores</a></li>
+            <li><a href="#">Sustainability</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Newsletter</h4>
+          <form class="newsletter-form" onsubmit="event.preventDefault(); showToast('Subscribed to ORIGIN Newsletter!');">
+            <p>Join the inner circle for early access drops.</p>
+            <div class="input-group">
+              <input type="email" placeholder="Enter your email" required>
+              <button type="submit">Join</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 ORIGIN. All rights reserved.</p>
+        <p>Terms & Conditions &bull; Privacy Policy</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       Shopping Cart Drawer Component
+       ========================================================================== -->
+  <div class="cart-drawer-overlay" id="cart-overlay">
+    <div class="cart-drawer">
+      <div class="cart-header">
+        <h3>Your Bag (<span id="cart-drawer-count">0</span>)</h3>
+        <button class="close-btn" id="close-cart-btn"><i class="ri-close-line"></i></button>
+      </div>
+
+      <div class="cart-body" id="cart-items-container">
+        <!-- Rendered dynamically -->
+      </div>
+
+      <div class="cart-footer">
+        <div class="cart-subtotal">
+          <span>Subtotal</span>
+          <span id="cart-subtotal-price">$0.00</span>
+        </div>
+        <button class="btn-checkout" onclick="handleCheckout()">Proceed to Checkout</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       Rich Product Detail View Modal Component
+       ========================================================================== -->
+  <div class="modal-overlay" id="quickview-modal">
+    <div class="modal-card">
+      <button class="modal-close-btn" id="close-modal-btn" aria-label="Close Product View">
+        <i class="ri-close-line"></i>
+      </button>
+
+      <!-- Left Column: Product Image Gallery -->
+      <div class="modal-img-wrapper">
+        <img src="" alt="ORIGIN Product Outfit" id="modal-product-img">
+      </div>
+
+      <!-- Right Column: Full Product Details -->
+      <div class="modal-info">
+        <div class="modal-product-header">
+          <span class="modal-section-tag" id="modal-product-section-tag">ORIGIN OUTLET</span>
+          <h3 class="product-title" id="modal-product-title">PRODUCT TITLE</h3>
+          <p class="product-price" id="modal-product-price">$0.00</p>
+        </div>
+
+        <p class="product-desc" id="modal-product-desc">
+          Contemporary streetwear piece constructed with premium craftsmanship and signature silhouette.
+        </p>
+
+        <!-- Color indicator badges -->
+        <div class="color-badge-container" id="modal-product-colors">
+          <span class="color-badge">Washed Black</span>
+        </div>
+
+        <!-- Size Selection -->
+        <div class="size-selector-wrapper">
+          <div class="size-selector-header">
+            <span class="size-label">Select Size</span>
+            <span class="size-guide-link" onclick="showToast('Fit Notice: True to size. For an oversized look, size up.')">Fit Guide</span>
+          </div>
+          <div class="size-selector">
+            <div class="size-option" data-size="S">S</div>
+            <div class="size-option active" data-size="M">M</div>
+            <div class="size-option" data-size="L">L</div>
+            <div class="size-option" data-size="XL">XL</div>
+            <div class="size-option" data-size="XXL">XXL</div>
+          </div>
+        </div>
+
+        <!-- Quantity & Add to Cart -->
+        <div class="modal-action-row">
+          <div class="qty-picker">
+            <button class="qty-btn" id="modal-qty-dec">-</button>
+            <span id="modal-qty-value">1</span>
+            <button class="qty-btn" id="modal-qty-inc">+</button>
+          </div>
+          <button class="btn-add-modal" id="modal-add-to-cart-btn">
+            <i class="ri-shopping-bag-line"></i> Add to Bag
+          </button>
+        </div>
+
+        <!-- Product Accordion Specifications -->
+        <div class="detail-accordion-group">
+          <div class="accordion-item active">
+            <div class="accordion-header">
+              <span>Fabric & Composition</span>
+              <i class="ri-arrow-down-s-line"></i>
+            </div>
+            <div class="accordion-body" id="modal-product-fabric">
+              100% Organic Heavyweight Cotton (280GSM - 380GSM).
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <div class="accordion-header">
+              <span>Silhouette & Fit</span>
+              <i class="ri-arrow-down-s-line"></i>
+            </div>
+            <div class="accordion-body" id="modal-product-fit">
+              Oversized contemporary drop shoulder silhouette. Engineered for fluid drape and movement.
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <div class="accordion-header">
+              <span>Care & Maintenance</span>
+              <i class="ri-arrow-down-s-line"></i>
+            </div>
+            <div class="accordion-body" id="modal-product-care">
+              Machine wash cold inside out with like colors. Tumble dry low or line dry to preserve fabric density and color richness.
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <div class="accordion-header">
+              <span>Shipping & Returns</span>
+              <i class="ri-arrow-down-s-line"></i>
+            </div>
+            <div class="accordion-body">
+              Dispatched within 48 hours. Complimentary worldwide express shipping on orders over $150. 30-day effortless returns policy.
+            </div>
+          </div>
+        </div>
+
+        <!-- Recommended Outfits Grid -->
+        <div class="modal-recommended-section">
+          <h4>Complete The Look</h4>
+          <div class="modal-recommended-grid" id="modal-recommended-grid">
+            <!-- Dynamically populated -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- Application Script -->
+  <script src="app.js"></script>
+</body>
+</html>
